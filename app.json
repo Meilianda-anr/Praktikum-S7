@@ -3,7 +3,7 @@
     "name": "Etalase",
     "slug": "etalase",
     "version": "1.0.0",
-    "schame": "etalase",
+    "scheme": "etalase",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
